@@ -1,0 +1,20 @@
+
+[gd_scene format=3 uid="uid://bnelrhn4hutbh"]
+
+[ext_resource type="Texture2D" uid="uid://cb273vi2kuqh5" path="res://Assets/Sprites/place_hand_drawn_platform.png" id="1_hddv2"]
+[ext_resource type="Script" uid="uid://ni6qotdf60cp" path="res://Scenes/drawn_platform.gd" id="1_xpm0e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4e04t"]
+size = Vector2(32, 16)
+
+[node name="drawn_platform" type="AnimatableBody2D" unique_id=1739470439]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_xpm0e")
+replacement_scene_path = "res://Scenes/pixel_platform.tscn"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1848619999]
+texture = ExtResource("1_hddv2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1007315511]
+shape = SubResource("RectangleShape2D_4e04t")
